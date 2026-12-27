@@ -1,3 +1,6 @@
+<p align="center"><img width="450" height="253" alt="image_e7a5f4b21" src="https://github.com/user-attachments/assets/aabdef62-59a3-4db1-81ae-658ba5cbadd3" />
+</p>
+
 # go-redis-lite
 
 A Redis-inspired, in-memory data server built from scratch in Go.
