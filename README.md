@@ -287,4 +287,4 @@ go-redis-lite/
 
 ## Acknowledgements
 
-Built this project while working through CodeCrafters' **Build Your Own Redis** challenge, using its staged milestones to implement Redis concepts step by step. Explored the design further through additional features, tests, and benchmarks.
+Built this project while working through CodeCrafters **Build Your Own Redis** challenge, using its staged milestones to implement Redis concepts step by step. Explored the design further through additional features, tests, and benchmarks.
