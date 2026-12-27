@@ -137,7 +137,7 @@ func CheckAndCreateFile(flags server.FlagEntry) string {
 }
 
 func main() {
-	fmt.Println("Logs from your program will appear here!")
+	fmt.Println("Logs from the project will appear here!")
 	allFlags := readAllFlags()
 
 	validateInit(allFlags)
