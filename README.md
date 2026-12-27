@@ -81,6 +81,7 @@ The server follows a layered architecture consisting of four primary components:
 ### Request lifecycle
 
 ```mermaid
+%%{init: {"themeVariables": {"fontSize": "12px"}, "flowchart": {"nodeSpacing": 16, "rankSpacing": 20, "padding": 5}}}%%
 flowchart TD
     A[Redis Client] --> B[TCP Listener]
     B --> C[Client Goroutine]
@@ -280,3 +281,7 @@ go-redis-lite/
 ├── go.mod
 └── go.sum
 ```
+
+## Acknowledgements
+
+Built this project while working through CodeCrafters' **Build Your Own Redis** challenge, using its staged milestones to implement Redis concepts step by step. Explored the design further through additional features, tests, and benchmarks.
